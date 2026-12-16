@@ -84,8 +84,10 @@ export const gallery = [
 ];
 
 export const googleReviews = [
-  { name:"Google review", when:"Commerce student", text:"One of the best coaching centre.. One of the best knowledgeable teacher. A friendly and a helpful person as well... Best tutorial house for commerce aspirants." },
-  { name:"Google review", when:"Commerce student", text:"Great teacher indeed. Got a lot of help from him. A big thanks to him for all the help i recieved." },
-  { name:"Google review", when:"Commerce student", text:"Sir is very calm and good in nature he never shouts neither behaves rude with us if we are not getting one chapter he makes understand that chapter again and again" },
-  { name:"Google review", when:"Commerce student", text:"Very nice tutorial. Best commerce teacher in madhyamgram." },
+  { name:"SSK Hits", when:"Commerce student", text:"One of the best coaching centre.. One of the best knowledgeable teacher. Best tutorial house for commerce aspirants." },
+  { name:"Soumily Bose", when:"Commerce student", text:"Great teacher indeed. Got a lot of help from him. A big thanks to him for all the help i recieved." },
+  { name:"Ruma Das", when:"Commerce student", text:"Sir is very calm and good in nature. If we are not getting one chapter he makes understand that chapter again and again." },
+  { name:"Kabil Dhar", when:"Commerce student", text:"Very nice tutorial. Best commerce teacher in madhyamgram." },
+  { name:"Archita", when:"Commerce student", text:"Most respectful teacher Avishek sir. I am really happy to get avishek sir as my teacher." },
+  { name:"Swastika Mary Roy", when:"Commerce student", text:"This place is lovely, it is a perfect tution for study commerce and other commerce subject." },
 ] as const;

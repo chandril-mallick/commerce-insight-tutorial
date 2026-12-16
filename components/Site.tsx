@@ -540,9 +540,9 @@ export default function Site() {
         </div>
         <div ref={diagramsRailRef} className="no-scrollbar snap-rail mx-auto mt-10 flex max-w-7xl gap-4 overflow-x-auto px-4 pb-2 sm:px-6 lg:grid lg:grid-cols-4 lg:overflow-visible" aria-label="Subjects carousel">
           {[
-            ["/images/diagram-accountancy.svg?v=20261216-5", "Accountancy", "Journal → ledger → trial balance → balance sheet"],
+            ["/images/calculator-ledger.jpg?v=20261216-6", "Accountancy", "Journal → ledger → trial balance → balance sheet"],
             ["/images/diagram-business-studies.svg?v=20261216-5", "Business Studies", "Management & marketing with real business examples"],
-            ["/images/diagram-economics.svg?v=20261216-5", "Economics", "Demand, supply, markets — graphs and board answers"],
+            ["/images/economics-diagram.jpg?v=20261216-6", "Economics", "Demand, supply, markets — graphs and board answers"],
             ["/images/diagram-commercial-studies.svg?v=20261216-5", "Commercial Studies", "Class IX–X commerce foundations, made simple"],
           ].map(([src, title, text]) => (
             <figure key={src} className="card-lift w-[min(82vw,340px)] shrink-0 overflow-hidden rounded-[1.75rem] bg-navy shadow-lg sm:w-[46vw] lg:w-auto lg:max-w-none">
