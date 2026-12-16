@@ -325,7 +325,7 @@ export default function Site() {
               <span className="absolute left-3 top-3 z-10 rounded-2xl bg-white/95 px-3 py-1.5 text-xs font-extrabold text-navy shadow-lg sm:left-4 sm:top-4 sm:px-4 sm:py-2 sm:text-sm">★ 5.0 <span className="font-semibold text-muted">· 290 reviews</span></span>
               <span className="absolute bottom-14 right-3 z-10 rounded-2xl bg-navy/90 px-3 py-1.5 text-xs font-extrabold text-white shadow-lg ring-1 ring-cyanx/40 sm:right-4 sm:px-4 sm:py-2 sm:text-sm">ICSE · ISC · CBSE · NIOS · Strive for Excellence</span>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img decoding="async" src="/images/hero.jpg" alt="Students learning at Commerce Insight Tutorial, Madhyamgram" className="aspect-[16/10] w-full bg-mist object-cover object-center" loading="eager" fetchPriority="high" />
+              <img decoding="async" src="/images/real-hero-classroom.jpg?v=20261216-4" alt="Students learning at Commerce Insight Tutorial, Madhyamgram" className="aspect-[16/10] w-full bg-mist object-cover object-center" loading="eager" fetchPriority="high" />
               <figcaption className="bg-white px-5 py-3 text-xs font-semibold text-muted">Commerce students learning at Commerce Insight Tutorial, Madhyamgram</figcaption>
             </figure>
           </div>
@@ -346,7 +346,7 @@ export default function Site() {
         <div className="grid items-center gap-10 lg:grid-cols-2">
           <figure className="overflow-hidden rounded-3xl shadow-xl shadow-navy/10">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img decoding="async" src="/images/about-students.jpg" alt="Commerce Insight students and teachers together at the centre" className="aspect-[16/10] h-full w-full bg-mist object-cover object-center" loading="eager" />
+            <img decoding="async" src="/images/real-about-students.jpg?v=20261216-4" alt="Commerce Insight students and teachers together at the centre" className="aspect-[16/10] h-full w-full bg-mist object-cover object-center" loading="eager" />
             <figcaption className="bg-white px-5 py-3 text-xs font-semibold text-muted">
               Commerce students learning together at Commerce Insight Tutorial, Madhyamgram.
             </figcaption>
@@ -566,7 +566,7 @@ Real student success, powered by concept clarity and consistent practice.
           <div className="mt-10 grid gap-4 text-left sm:grid-cols-2 lg:grid-cols-4">
             <article className="card-lift overflow-hidden rounded-[1.75rem] bg-white text-ink shadow-lg">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img decoding="async" src="/images/gallery-classroom.jpg" alt="Commerce students at Commerce Insight Tutorial" loading="eager" className="aspect-[4/5] w-full object-cover object-top" />
+              <img decoding="async" src="/images/real-achievement-certificates.jpg?v=20261216-4" alt="Certificates and achievements at Commerce Insight Tutorial" loading="eager" className="aspect-[4/5] w-full object-cover object-top" />
               <div className="p-5">
                 <span className="rounded-full bg-amberx px-3 py-1 text-[11px] font-extrabold uppercase tracking-wide text-navy">Classes IX–XII · Commerce</span>
                 <h3 className="mt-3 font-display text-lg font-extrabold leading-snug text-navy">Strive for Excellence</h3>

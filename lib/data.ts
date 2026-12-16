@@ -76,12 +76,11 @@ export const faqs = [
 ];
 
 export const gallery = [
-  { src:"/images/gallery-classroom.jpg", label:"Commerce classroom learning", category:"Students" },
-  { src:"/images/gallery-students.jpg", label:"Students learning together", category:"Students" },
-  { src:"/images/gallery-maths.jpg", label:"Accountancy practice", category:"Students" },
-  { src:"/images/gallery-board-revision.jpg", label:"Board revision and mock tests", category:"Achievements" },
-  { src:"/images/about-students.jpg", label:"Guidance at the centre", category:"Events" },
-  { src:"/images/hero.jpg", label:"Life at Commerce Insight Tutorial", category:"Events" },
+  { src:"/images/real-gallery-students.jpg?v=20261216-4", label:"Students learning together at the centre", category:"Students" },
+  { src:"/images/real-gallery-group.jpg?v=20261216-4", label:"Commerce Insight student family", category:"Events" },
+  { src:"/images/real-gallery-achievements.jpg?v=20261216-4", label:"Certificates, books and achievements", category:"Achievements" },
+  { src:"/images/real-gallery-signboard.jpg?v=20261216-4", label:"Commerce Insight Tutorial, Madhyamgram", category:"Events" },
+  { src:"/images/real-gallery-centre.jpg?v=20261216-4", label:"Inside the centre", category:"Students" },
 ];
 
 export const googleReviews = [

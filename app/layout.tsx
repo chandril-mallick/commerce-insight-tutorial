@@ -28,7 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <head>
-        <link rel="preload" as="image" href="/images/hero.jpg" fetchPriority="high" />
+        <link rel="preload" as="image" href="/images/real-hero-classroom.jpg?v=20261216-4" fetchPriority="high" />
         <link rel="preload" as="image" href="/logo.svg?v=20261216-logo" fetchPriority="high" />
         <link rel="preload" as="image" href="/logo-light.svg?v=20261216-logo" />
       </head>
