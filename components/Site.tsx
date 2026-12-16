@@ -14,17 +14,18 @@ const NAV = [
   ["Contact", "#contact"],
 ] as const;
 
-/* Supplied Commerce Insight logo: dark text on light surfaces, white-text variant on navy. */
+/* New Commerce Insight logo (white background removed): horizontal on light
+   surfaces, stacked light variant in the navy footer. */
 function Logo({ variant = "horizontal" }: { variant?: "horizontal" | "stacked" }) {
   return (
     <a href="#home" className="inline-flex shrink-0 items-center" aria-label="Commerce Insight Tutorial home">
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src={variant === "stacked" ? "/logo-light.svg?v=20261216-logo" : "/logo.svg?v=20261216-logo"}
+        src={variant === "stacked" ? "/commerce-logo-stacked-light.png?v=20261216-logo2" : "/commerce-logo-horizontal.png?v=20261216-logo2"}
         alt="Commerce Insight Tutorial"
-        width={330}
-        height={72}
-        loading="eager" className={`brand-logo w-auto object-contain ${variant === "stacked" ? "h-14 max-w-[320px]" : "h-12 max-w-[300px]"}`}
+        width={variant === "stacked" ? 900 : 1419}
+        height={variant === "stacked" ? 745 : 340}
+        loading="eager" className={`brand-logo w-auto object-contain ${variant === "stacked" ? "h-28 max-w-[240px]" : "h-14 max-w-[300px]"}`}
       />
     </a>
   );
@@ -41,7 +42,7 @@ function MobileFloatingLogo({ visible }: { visible: boolean }) {
     >
       {/* Original logo directly on the header background — no capsule */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img decoding="async" src="/logo.svg?v=20261216-logo" alt="Commerce Insight Tutorial" width={330} height={72} className="brand-logo h-10 w-auto max-w-[76vw] object-contain sm:h-11" loading="eager" />
+      <img decoding="async" src="/commerce-logo-horizontal.png?v=20261216-logo2" alt="Commerce Insight Tutorial" width={1419} height={340} className="brand-logo h-10 w-auto max-w-[76vw] object-contain sm:h-11" loading="eager" />
     </a>
   );
 }
@@ -157,7 +158,7 @@ function Onboarding({ onDone }: { onDone: (destination?: string) => void }) {
         <div key={step} className="fade-up w-full text-center">
           <div className="mx-auto mb-6 w-fit">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img decoding="async" src="/logo-light.svg?v=20261216-logo" alt="Commerce Insight Tutorial" width={330} height={72} className="brand-logo floating-logo mx-auto h-16 w-auto max-w-[86vw] object-contain sm:h-20" loading="eager" />
+            <img decoding="async" src="/commerce-logo-stacked-light.png?v=20261216-logo2" alt="Commerce Insight Tutorial" width={900} height={745} className="brand-logo floating-logo mx-auto h-40 w-auto max-w-[86vw] object-contain sm:h-48" loading="eager" />
           </div>
           <p className="text-xs font-bold uppercase tracking-[0.25em] text-amberx">{s.kicker}</p>
           <h1 className="mt-4 font-display text-4xl font-extrabold leading-tight sm:text-5xl">{s.title}</h1>

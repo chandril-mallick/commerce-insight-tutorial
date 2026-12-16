@@ -176,7 +176,7 @@ export default function Checkout() {
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
           <Link href="/" aria-label="Commerce Insight Tutorial home" className="inline-flex shrink-0 items-center">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img decoding="async" src="/logo-light.svg?v=20261216-logo" alt="Commerce Insight Tutorial" width={330} height={72} loading="eager" className="brand-logo h-11 w-auto max-w-[62vw] sm:h-14" />
+            <img decoding="async" src="/commerce-logo-horizontal-light.png?v=20261216-logo2" alt="Commerce Insight Tutorial" width={1419} height={340} loading="eager" className="brand-logo h-11 w-auto max-w-[62vw] sm:h-14" />
           </Link>
           <div className="flex items-center gap-3">
             <span className="hidden items-center gap-1.5 rounded-full bg-white/10 px-3.5 py-1.5 text-xs font-extrabold text-white ring-1 ring-white/15 sm:inline-flex">
@@ -526,7 +526,7 @@ export default function Checkout() {
       <footer className="bg-navy pb-[max(2rem,env(safe-area-inset-bottom))] pt-10 text-white">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 sm:px-6">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img decoding="async" src="/logo-light.svg?v=20261216-logo" alt="Commerce Insight Tutorial" width={330} height={72} loading="eager" className="brand-logo h-12 w-auto max-w-[76vw]" />
+          <img decoding="async" src="/commerce-logo-horizontal-light.png?v=20261216-logo2" alt="Commerce Insight Tutorial" width={1419} height={340} loading="eager" className="brand-logo h-12 w-auto max-w-[76vw]" />
           <p className="text-xs font-semibold text-cyansoft">
             Commerce Insight Tutorial · Madhyamgram 700129 · <a href="tel:+919804488560" className="text-white underline decoration-amberx decoration-2 underline-offset-4">098044 88560</a>
             {" · "}<Link href="/privacy" className="underline-offset-4 hover:underline">Privacy Policy</Link>{" · "}<Link href="/terms" className="underline-offset-4 hover:underline">Terms</Link>
