@@ -110,24 +110,24 @@ function CarouselControls({ targetRef, label }: { targetRef: RefObject<HTMLDivEl
 const onboardingScreens = [
   {
     kicker: "Welcome to Commerce Insight Tutorial",
-    title: "Learn strong. Score higher.",
-    text: "Classes IX–XII, B.Com, BBA & MBA — commerce taught with care in Madhyamgram. Strive for Excellence.",
-    formula: "STRIVE FOR EXCELLENCE · MADHYAMGRAM",
+    title: "Master commerce. Build your future.",
+    text: "Accountancy, Business Studies and Economics for Classes IX–XII, plus B.Com, BBA & MBA — in Madhyamgram. Strive for Excellence.",
+    formula: "JOURNAL → LEDGER → BALANCE SHEET",
     chips: ["Classes IX–XII", "B.Com · BBA · MBA", "★ 5.0 · 290 Google reviews"],
   },
   {
-    kicker: "Discover Your Learning Journey",
-    title: "Commerce, made clear.",
-    text: "Accountancy, Business Studies, Economics and commercial subjects for Classes IX–XII, plus B.Com, BBA and MBA support.",
+    kicker: "Debit · Credit · Clarity",
+    title: "Every entry, explained.",
+    text: "From your first journal entry to partnership accounts, management principles and Economics graphs — commerce concepts taught step by step until they click.",
     formula: "ICSE · ISC · CBSE · NIOS",
-    chips: ["Specialised teachers", "Regular tests", "Personal guidance"],
+    chips: ["Accountancy formats", "Board-pattern answers", "Personal guidance"],
   },
   {
-    kicker: "Start Learning",
-    title: "Your learning journey starts here.",
-    text: "Pick your course, read the details, add student details and preview the admission payment flow with PhonePe, Google Pay, UPI or card — demo checkout, no real charge.",
+    kicker: "Admission Open · Madhyamgram",
+    title: "Your commerce journey starts here.",
+    text: "Choose Class IX–XII commerce or B.Com, BBA & MBA support, check the syllabus, and send a quick admission enquiry. Batch timing and final fee are confirmed by the centre.",
     formula: "ACCOUNTANCY · BUSINESS STUDIES · ECONOMICS",
-    chips: ["Explore 10 courses", "Preview demo checkout", "PhonePe · Google Pay · UPI · Card"],
+    chips: ["Explore 10 commerce courses", "Board preparation", "WhatsApp enquiry"],
   },
 ];
 
@@ -253,7 +253,7 @@ export default function Site() {
     (f) => f.q.toLowerCase().includes(faqQuery.toLowerCase()) || f.a.toLowerCase().includes(faqQuery.toLowerCase())
   );
 
-  const whatsappMessage = `Hello Sir, I am interested in joining Commerce Insight Tutorial${
+  const whatsappMessage = `Hello Sir, I am interested in joining Commerce Insight Tutorial for commerce${
     enrollCourse ? ` for ${enrollCourse.title}` : ""
   }. Please share course details and batch information.`;
 
@@ -284,7 +284,7 @@ export default function Site() {
       {/* HERO */}
       <section data-section="1-hero-highlights" id="home" className="relative overflow-hidden border-b-4 border-amberx bg-white text-navy">
         <div className="pointer-events-none absolute inset-0" aria-hidden="true">
-          {["Accountancy", "Business Studies", "Economics", "Commercial Studies", "ICSE · ISC · CBSE · NIOS"].map((f, i) => (
+          {["Debit = Credit", "Journal → Ledger", "Balance Sheet", "Ratio Analysis", "Demand · Supply · Market"].map((f, i) => (
             <span
               key={f}
               className="floaty absolute hidden font-mono font-bold text-cyanx/15 md:block"
@@ -297,18 +297,18 @@ export default function Site() {
         <div className="relative mx-auto grid max-w-7xl items-center gap-6 px-4 pb-12 pt-28 sm:gap-8 sm:px-6 sm:pb-16 sm:pt-32 lg:grid-cols-2 lg:pb-24 lg:pt-16">
           <div className="fade-up relative z-10">
             <p className="inline-flex items-center gap-2 rounded-full bg-amberx/15 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.18em] text-navy ring-1 ring-amberx/50">
-              Learn · Explore · Excel
+              Accountancy · Business Studies · Economics
             </p>
             <h1 className="text-balance mt-5 font-display text-[clamp(2.35rem,11vw,4.5rem)] font-extrabold leading-[1.02] tracking-tight">
-              Learn Strong.
-              <span className="relative block text-cobalt">Score Higher.<svg className="absolute -bottom-2 left-0 w-[min(14rem,72vw)] text-amberx" viewBox="0 0 220 12" fill="none" aria-hidden="true"><path d="M3 9C60 3 160 3 217 8" stroke="currentColor" strokeWidth="5" strokeLinecap="round"/></svg></span>
+              Master Commerce.
+              <span className="relative block text-cobalt">Build Your Future.<svg className="absolute -bottom-2 left-0 w-[min(14rem,72vw)] text-amberx" viewBox="0 0 220 12" fill="none" aria-hidden="true"><path d="M3 9C60 3 160 3 217 8" stroke="currentColor" strokeWidth="5" strokeLinecap="round"/></svg></span>
             </h1>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
-              Classes IX–XII commerce for ICSE, ISC, CBSE & NIOS, plus B.Com, BBA and MBA — taught by Mr. Avishek Dam, M.Com, B.Ed, in Madhyamgram. Strive for Excellence.
+              From journal entries and ledgers to balance sheets, business concepts and Economics graphs — Classes IX–XII commerce (ICSE, ISC, CBSE & NIOS) plus B.Com, BBA & MBA, taught by Mr. Avishek Dam, M.Com, B.Ed, in Madhyamgram.
             </p>
             <div className="mt-7 grid grid-cols-1 gap-3 min-[420px]:grid-cols-2 sm:flex sm:flex-wrap">
               <a href="#courses" className="inline-flex min-h-[52px] items-center justify-center rounded-full bg-amberx px-6 text-center font-display font-extrabold text-navy transition hover:brightness-110 sm:px-7">
-                Explore Courses
+                Explore Commerce Courses
               </a>
               <a href="/checkout" className="inline-flex min-h-[52px] items-center justify-center rounded-full px-6 text-center font-display font-extrabold text-navy ring-2 ring-navy transition hover:bg-navy hover:text-white sm:px-7">
                 Enroll Now →
@@ -319,23 +319,23 @@ export default function Site() {
               <span className="text-sm font-extrabold">5.0 <span className="text-amberx">★★★★★</span></span>
               <span className="truncate text-xs font-semibold text-muted">290 Google reviews</span>
             </a>
-            <p className="mt-4 text-sm font-semibold text-muted">Classes IX–XII · B.Com · BBA · MBA · ICSE · ISC · CBSE · NIOS · Accountancy · Business Studies · Economics</p>
+            <p className="mt-4 text-sm font-semibold text-muted">Class IX Commercial Studies → Class XII Accountancy → B.Com · BBA · MBA · ICSE · ISC · CBSE · NIOS</p>
           </div>
           <div className="relative">
             <figure className="relative overflow-hidden rounded-[1.75rem] bg-mist ring-2 ring-amberx shadow-xl shadow-navy/15">
               <span className="absolute left-3 top-3 z-10 rounded-2xl bg-white/95 px-3 py-1.5 text-xs font-extrabold text-navy shadow-lg sm:left-4 sm:top-4 sm:px-4 sm:py-2 sm:text-sm">★ 5.0 <span className="font-semibold text-muted">· 290 reviews</span></span>
-              <span className="absolute bottom-14 right-3 z-10 rounded-2xl bg-navy/90 px-3 py-1.5 text-xs font-extrabold text-white shadow-lg ring-1 ring-cyanx/40 sm:right-4 sm:px-4 sm:py-2 sm:text-sm">ICSE · ISC · CBSE · NIOS · Strive for Excellence</span>
+              <span className="absolute bottom-14 right-3 z-10 rounded-2xl bg-navy/90 px-3 py-1.5 text-xs font-extrabold text-white shadow-lg ring-1 ring-cyanx/40 sm:right-4 sm:px-4 sm:py-2 sm:text-sm">Journal · Ledger · Trial Balance · Balance Sheet</span>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img decoding="async" src="/images/real-hero-classroom.jpg?v=20261216-4" alt="Students learning at Commerce Insight Tutorial, Madhyamgram" className="aspect-[16/10] w-full bg-mist object-cover object-center" loading="eager" fetchPriority="high" />
-              <figcaption className="bg-white px-5 py-3 text-xs font-semibold text-muted">Commerce students learning at Commerce Insight Tutorial, Madhyamgram</figcaption>
+              <figcaption className="bg-white px-5 py-3 text-xs font-semibold text-muted">Commerce students at work — accounts, concepts and board preparation in Madhyamgram</figcaption>
             </figure>
           </div>
         </div>
         {/* Highlights merged into Hero (Section 1) */}
-      <div className="relative overflow-hidden bg-amberx py-3" aria-hidden="true"><div className="ticker-track flex w-max gap-10 whitespace-nowrap font-display text-sm font-extrabold uppercase tracking-widest text-navy">{Array(2).fill(["Classes IX–XII","B.Com · BBA · MBA","ICSE · ISC · CBSE · NIOS","Accountancy","Business Studies","Economics","Madhyamgram · Strive for Excellence"]).flat().map((t,i)=>(<span key={i}>✦ {t}</span>))}</div></div>
+      <div className="relative overflow-hidden bg-amberx py-3" aria-hidden="true"><div className="ticker-track flex w-max gap-10 whitespace-nowrap font-display text-sm font-extrabold uppercase tracking-widest text-navy">{Array(2).fill(["Debit = Credit","Journal → Ledger → Balance Sheet","Accountancy XI–XII","Business Studies","Economics Graphs","ICSE · ISC · CBSE · NIOS","B.Com · BBA · MBA","Strive for Excellence"]).flat().map((t,i)=>(<span key={i}>✦ {t}</span>))}</div></div>
       <div aria-label="Highlights" className="relative border-b border-border bg-white">
         <div className="no-scrollbar mx-auto flex max-w-7xl gap-8 overflow-x-auto px-4 py-5 sm:px-6 lg:justify-between">
-          {[["∑","Accountancy"],["✎","Board Preparation"],["⚖","Business Studies"],["₹","Economics"],["◎","Concept-Based"],["♡","Personal Guidance"]].map(([icon,label])=>(
+          {[["∑","Journal to Balance Sheet"],["✎","Board Answer Writing"],["⚖","Business Concepts"],["₹","Economics & Graphs"],["◎","Numerical Practice"],["♡","Personal Guidance"]].map(([icon,label])=>(
             <span key={label} className="flex shrink-0 items-center gap-2 text-sm font-bold text-ink"><span className="text-lg text-cyanx" aria-hidden="true">{icon}</span>{label}</span>
           ))}
         </div>
@@ -347,21 +347,21 @@ export default function Site() {
         <div className="grid items-center gap-10 lg:grid-cols-2">
           <figure className="overflow-hidden rounded-3xl shadow-xl shadow-navy/10">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img decoding="async" src="/images/real-about-students.jpg?v=20261216-4" alt="Commerce Insight students and teachers together at the centre" className="aspect-[16/10] h-full w-full bg-mist object-cover object-center" loading="eager" />
+            <img decoding="async" src="/images/real-about-students.jpg?v=20261216-4" alt="Commerce Insight students learning together at the centre" className="aspect-[16/10] h-full w-full bg-mist object-cover object-center" loading="eager" />
             <figcaption className="bg-white px-5 py-3 text-xs font-semibold text-muted">
-              Commerce students learning together at Commerce Insight Tutorial, Madhyamgram.
+              Real classroom moments with commerce students at Commerce Insight Tutorial, Madhyamgram.
             </figcaption>
           </figure>
           <div>
-            <p className="text-xs font-bold uppercase tracking-[0.25em] text-cyanx">About the Institute</p>
+            <p className="text-xs font-bold uppercase tracking-[0.25em] text-cyanx">About Commerce Insight</p>
             <h2 className="mt-3 font-display text-3xl font-extrabold leading-tight text-navy sm:text-4xl">
-              Strong basics today. Confident results tomorrow.
+              Where commerce concepts finally click.
             </h2>
             <p className="mt-5 leading-relaxed text-muted">
-              Commerce Insight Tutorial teaches Classes IX to XII for ICSE, ISC, CBSE and NIOS boards, along with B.Com, BBA and MBA students. Led by Mr. Avishek Dam, M.Com, B.Ed, the tutorial is known in Madhyamgram for clear explanations, individual attention and a supportive, friendly environment — Strive for Excellence.
+              Commerce Insight Tutorial is Madhyamgram's commerce classroom: Commercial Studies in Classes IX–X, Accountancy, Business Studies and Economics in Classes XI–XII (ICSE, ISC, CBSE & NIOS), and accounting, finance, marketing and management support for B.Com, BBA and MBA students. Led by Mr. Avishek Dam, M.Com, B.Ed, it is known for clear explanations, individual attention and a supportive, friendly environment — Strive for Excellence.
             </p>
             <ul className="mt-6 space-y-3 font-semibold text-ink">
-              {["Classes IX–XII — ICSE, ISC, CBSE & NIOS", "B.Com, BBA & MBA commerce support", "Accountancy, Business Studies & Economics", "Doubt-clearing, projects and personal guidance"].map((t) => (
+              {["IX–X Commercial Studies — ICSE, CBSE & NIOS board focus", "XI–XII Accountancy, Business Studies & Economics — ISC, CBSE & NIOS", "B.Com, BBA & MBA — accounting, finance, marketing & management", "Projects, previous-year questions and personal doubt-clearing"].map((t) => (
                 <li key={t} className="flex gap-3">
                   <span className="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-cyanx/15 text-sm text-cyanx">✓</span>
                   {t}
@@ -378,21 +378,21 @@ export default function Site() {
         <div className="grid items-center gap-8 lg:grid-cols-[1fr_1.4fr] lg:gap-14">
           <figure className="aesthetic-side relative min-h-[300px] overflow-hidden sm:min-h-[380px]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img decoding="async" src="/images/teacher.jpg?v=20261216-3" alt="Teacher explaining at the whiteboard at Commerce Insight Tutorial" className="absolute inset-0 h-full w-full bg-mist object-cover object-center" loading="eager" />
+            <img decoding="async" src="/images/teacher.jpg?v=20261216-3" alt="Commerce teaching at the whiteboard at Commerce Insight Tutorial" className="absolute inset-0 h-full w-full bg-mist object-cover object-center" loading="eager" />
           </figure>
           <div className="px-1 sm:px-2">
-            <p className="text-xs font-bold uppercase tracking-[0.25em] text-cyanx">Meet Your Teacher</p>
+            <p className="text-xs font-bold uppercase tracking-[0.25em] text-cyanx">Meet Your Commerce Mentor</p>
             <h3 className="mt-3 font-display text-3xl font-extrabold text-navy sm:text-4xl">Mr. Avishek Dam</h3>
             <p className="mt-1 font-semibold text-tealx">M.Com, B.Ed — Commerce Insight Tutorial · Strive for Excellence</p>
             <p className="mt-5 leading-relaxed text-muted">
-              Avishek Sir teaches commerce with patience and personal attention — explaining a chapter again and again until every student understands. That care is what students mention again and again in our 290 Google reviews.
+              Avishek Sir turns the chapters students fear — partnership accounts, company accounts, ratio analysis, macroeconomics — into clear, practised steps. He explains again and again until every student understands; that patience is what students mention again and again in our 290 Google reviews.
             </p>
             <dl className="mt-7 grid gap-x-8 gap-y-5 text-sm sm:grid-cols-2">
               {[
-                ["Experience", "M.Com, B.Ed — commerce specialist", <><circle cx="12" cy="12" r="8.5" /><path d="M12 7v5l3.5 2" /></>],
-                ["Teaching focus", "Classes IX–XII, B.Com, BBA & MBA", <><circle cx="12" cy="12" r="8.5" /><circle cx="12" cy="12" r="4.5" /><circle cx="12" cy="12" r="1" fill="currentColor" /></>],
+                ["Qualification", "M.Com, B.Ed — commerce specialist", <><circle cx="12" cy="12" r="8.5" /><path d="M12 7v5l3.5 2" /></>],
+                ["Teaching focus", "IX–XII commerce · B.Com · BBA · MBA", <><circle cx="12" cy="12" r="8.5" /><circle cx="12" cy="12" r="4.5" /><circle cx="12" cy="12" r="1" fill="currentColor" /></>],
                 ["Expertise", "Accountancy · Business Studies · Economics · Commercial Studies", <path d="M18 5H8l6 7-6 7h10" />],
-                ["Philosophy", "Strive for Excellence.", <><circle cx="12" cy="12" r="8.5" /><path d="m15.5 8.5-2 5-5 2 2-5z" /></>],
+                ["Motto", "Strive for Excellence.", <><circle cx="12" cy="12" r="8.5" /><path d="m15.5 8.5-2 5-5 2 2-5z" /></>],
               ].map(([k, v, icon]) => (
                 <div key={k as string} className="flex gap-3.5">
                   <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-amberx/20 text-navy" aria-hidden="true">
@@ -423,13 +423,12 @@ export default function Site() {
       {/* COURSES */}
       <section data-section="4-courses" id="courses" className="bg-white py-12 lg:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
-          <p className="eyebrow mx-auto flex w-fit bg-cyanx/10 text-cyanx">Courses & Programmes</p>
+          <p className="eyebrow mx-auto flex w-fit bg-cyanx/10 text-cyanx">Commerce Courses</p>
           <h2 className="mt-3 text-center font-display text-3xl font-extrabold text-navy sm:text-4xl">
-            Every commerce class. Every board.
+            Pick your commerce path.
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-center text-muted">
-            Focused commerce tracks — Classes IX–XII for ICSE, ISC, CBSE & NIOS, plus B.Com, BBA and MBA support in Accountancy, Business Studies and Economics.
-            Tap Enroll Now to read full course details and preview the demo admission checkout (no real charge). Fees shown are indicative — final fee and batch timings are confirmed personally by the centre.
+            Start with Commercial Studies in Class IX, master Accountancy, Business Studies and Economics through Classes XI–XII boards, and continue into B.Com, BBA and MBA with the same mentor. Tap a course to see its chapter-wise syllabus. Fees shown are indicative — final fee and batch timings are confirmed personally by the centre.
           </p>
           <div className="no-scrollbar snap-rail -mx-4 mt-9 flex gap-2 overflow-x-auto px-4 pb-1 sm:mx-0 sm:flex-wrap sm:justify-center sm:overflow-visible sm:px-0" role="tablist" aria-label="Course filters">
             {filters.map((f) => (
@@ -446,7 +445,7 @@ export default function Site() {
               </button>
             ))}
           </div>
-          <p className="mt-6 text-center text-xs font-bold uppercase tracking-widest text-muted lg:hidden">Swipe to explore courses →</p>
+          <p className="mt-6 text-center text-xs font-bold uppercase tracking-widest text-muted lg:hidden">Swipe to explore commerce courses →</p>
           <div ref={coursesRailRef} className="rail tilt-scene -mx-4 mt-4 px-4 sm:-mx-6 sm:px-6" aria-label="Courses carousel">
             {visibleCourses.map((c) => (
               <article key={c.id} className="fade-up clean-card flex w-[min(78vw,300px)] flex-col p-4 sm:w-[310px]">
@@ -480,20 +479,20 @@ export default function Site() {
             ))}
           </div>
           <CarouselControls targetRef={coursesRailRef} label="courses" />
-          {visibleCourses.length === 0 && <p className="mt-10 text-center font-semibold text-muted">No courses in this category yet.</p>}
+          {visibleCourses.length === 0 && <p className="mt-10 text-center font-semibold text-muted">No commerce course in this category yet — try All Courses.</p>}
         </div>
       </section>
 
       {/* METHODOLOGY (Section 5) */}
       <section data-section="5-methodology" id="methodology" className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:py-24">
-        <p className="eyebrow mx-auto flex w-fit bg-cyanx/10 text-cyanx">Teaching Methodology</p>
-        <h2 className="mt-3 text-center font-display text-3xl font-extrabold text-navy sm:text-4xl">How we teach here</h2>
+        <p className="eyebrow mx-auto flex w-fit bg-cyanx/10 text-cyanx">The Commerce Insight Method</p>
+        <h2 className="mt-3 text-center font-display text-3xl font-extrabold text-navy sm:text-4xl">How commerce clicks here</h2>
         <ol ref={methodologyRailRef} className="rail -mx-4 mt-10 px-4 sm:-mx-6 sm:px-6 lg:mx-0 lg:grid lg:grid-cols-4 lg:gap-8 lg:overflow-visible lg:px-0" aria-label="Teaching methodology carousel">
           {[
-            ["01", "Understand the Concept", "Real-world intuition before any formula."],
-            ["02", "Learn Step by Step", "Chapter-wise teaching with notes and examples."],
-            ["03", "Practise Every Day", "Classwork, homework and regular chapter tests."],
-            ["04", "Revise and Test Your Understanding", "Tests, error logs and revision cycles."],
+            ["01", "Decode the Transaction", "What happened in the business? Debit, credit and why — before any format."],
+            ["02", "Journal → Ledger → Balance Sheet", "Every Accountancy chapter built step by step, format by format."],
+            ["03", "Practise Numericals Daily", "Classwork, homework and chapter tests until speed and accuracy are automatic."],
+            ["04", "Write Board-Ready Answers", "Previous-year questions, model tests and revision cycles before ICSE, ISC, CBSE & NIOS boards."],
           ].map(([n, t, d]) => (
             <li key={n} className="aesthetic-side relative w-[min(74vw,280px)] border-l-4 border-amberx bg-white py-6 pl-6 pr-5 sm:w-[280px] lg:w-auto">
               <span className="font-mono text-4xl font-extrabold text-cyanx/35">{n}</span>
@@ -509,17 +508,17 @@ export default function Site() {
       <section data-section="6-why-choose" id="why" className="bg-white py-12 sm:py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <p className="eyebrow mx-auto flex w-fit bg-cyanx/10 text-cyanx">Why Commerce Insight</p>
-        <h2 className="mt-3 text-center font-display text-3xl font-extrabold text-navy">Why choose Commerce Insight Tutorial?</h2>
+        <h2 className="mt-3 text-center font-display text-3xl font-extrabold text-navy">Why commerce students choose us</h2>
         <div ref={whyRailRef} className="rail tilt-scene -mx-4 mt-8 px-4 sm:-mx-6 sm:px-6" aria-label="Why choose Commerce Insight carousel">
           {[
-            ["◎", "Concept-Oriented Teaching", "Understanding over rote learning, always."],
-            ["▦", "Structured Learning", "Chapter-wise plan for ICSE, ISC, CBSE & NIOS."],
-            ["✎", "Regular Tests & Practice", "Daily practice builds speed and accuracy."],
-            ["♡", "Personal Guidance", "Attention to every student's weak chapters."],
-            ["?", "Doubt-Solving Support", "No doubt leaves the classroom unanswered."],
-            ["↻", "Exam-Focused Revision", "PYQs, mock tests and revision sprints."],
-            ["★", "5.0★ Student Trust", "290 Google reviews from students & parents."],
-            ["₹", "B.Com · BBA · MBA", "Commerce support beyond school, through graduation and beyond."],
+            ["∑", "Accountancy Format Mastery", "Journal, ledger, trial balance, partnership & company accounts — practised to perfection."],
+            ["⚖", "Business Studies with Examples", "Management, marketing and finance concepts linked to real businesses."],
+            ["₹", "Economics, Graphs Included", "Micro, macro and Indian economy — theory, diagrams and board answers together."],
+            ["✎", "Commercial Studies Projects", "Class IX–X concepts, projects and board-pattern answers for ICSE, CBSE & NIOS."],
+            ["?", "Doubts Cleared, Again & Again", "Sir re-explains a chapter until it clicks — students say so in reviews."],
+            ["↻", "PYQs & Model Tests", "Previous-year questions and revision sprints before every board examination."],
+            ["★", "5.0★ on Google", "290 Google reviews from commerce students in Madhyamgram."],
+            ["🎓", "School to Degree, One Mentor", "IX–XII boards to B.Com, BBA & MBA — commerce support that grows with you."],
           ].map(([icon, t, d]) => (
             <div key={t} className="tilt-card clean-card w-[min(76vw,290px)] p-5 sm:w-[290px]">
               <div className="grid h-11 w-11 place-items-center rounded-2xl bg-cyanx/15 text-xl font-extrabold text-cyanx" aria-hidden="true">{icon}</div>
@@ -535,16 +534,16 @@ export default function Site() {
       {/* COMMERCE SUBJECTS (Section 7) */}
       <section data-section="7-diagrams" id="diagrams" aria-label="Subjects visualised" className="overflow-hidden bg-mist py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
-          <p className="eyebrow mx-auto flex w-fit bg-amberx/20 text-navy">See It · Draw It · Solve It</p>
-          <h2 className="text-balance mt-3 text-center font-display text-3xl font-extrabold text-navy sm:text-4xl">Visualise Every Subject. Understand Every Concept.</h2>
-          <p className="mx-auto mt-4 max-w-2xl text-center text-muted">Accountancy, Business Studies, Economics and Commercial Studies — taught through examples, practice and personal guidance.</p>
+          <p className="eyebrow mx-auto flex w-fit bg-amberx/20 text-navy">Read the Ledger · See the Business</p>
+          <h2 className="text-balance mt-3 text-center font-display text-3xl font-extrabold text-navy sm:text-4xl">Four commerce subjects. One clear system.</h2>
+          <p className="mx-auto mt-4 max-w-2xl text-center text-muted">Accountancy numbers, Business Studies concepts, Economics graphs and Commercial Studies foundations — each taught the way board examiners expect you to present it.</p>
         </div>
         <div ref={diagramsRailRef} className="no-scrollbar snap-rail mx-auto mt-10 flex max-w-7xl gap-4 overflow-x-auto px-4 pb-2 sm:px-6 lg:grid lg:grid-cols-4 lg:overflow-visible" aria-label="Subjects carousel">
           {[
-            ["/images/diagram-maths.svg?v=20261216-3", "Accountancy", "Journal to balance sheet, step by step"],
-            ["/images/diagram-science.svg?v=20261216-3", "Business Studies", "Concepts with real business examples"],
-            ["/images/diagram-english.svg?v=20261216-3", "Economics", "Graphs, theory and board answers"],
-            ["/images/diagram-biology.svg?v=20261216-3", "Commercial Studies", "ICSE commerce, made simple"],
+            ["/images/diagram-accountancy.svg?v=20261216-5", "Accountancy", "Journal → ledger → trial balance → balance sheet"],
+            ["/images/diagram-business-studies.svg?v=20261216-5", "Business Studies", "Management & marketing with real business examples"],
+            ["/images/diagram-economics.svg?v=20261216-5", "Economics", "Demand, supply, markets — graphs and board answers"],
+            ["/images/diagram-commercial-studies.svg?v=20261216-5", "Commercial Studies", "Class IX–X commerce foundations, made simple"],
           ].map(([src, title, text]) => (
             <figure key={src} className="card-lift w-[min(82vw,340px)] shrink-0 overflow-hidden rounded-[1.75rem] bg-navy shadow-lg sm:w-[46vw] lg:w-auto lg:max-w-none">
               {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -559,10 +558,10 @@ export default function Site() {
       {/* RESULTS (Section 8) */}
       <section data-section="8-results" id="results" className="bg-navy py-10 text-white lg:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
-          <p className="text-center text-xs font-bold uppercase tracking-[0.25em] text-amberx">Results & Success Stories</p>
-          <h2 className="mt-3 text-center font-display text-3xl font-extrabold sm:text-4xl">Student achievements</h2>
+          <p className="text-center text-xs font-bold uppercase tracking-[0.25em] text-amberx">Commerce Achievements</p>
+          <h2 className="mt-3 text-center font-display text-3xl font-extrabold sm:text-4xl">Confidence, built chapter by chapter</h2>
           <p className="mx-auto mt-4 max-w-2xl text-center text-cyansoft">
-Real student success, powered by concept clarity and consistent practice.
+Certificates on the shelf, concepts in the notebook, confidence in the examination hall — commerce success built through clarity and consistent practice.
           </p>
           <div className="mt-10 grid gap-4 text-left sm:grid-cols-2 lg:grid-cols-4">
             <article className="card-lift overflow-hidden rounded-[1.75rem] bg-white text-ink shadow-lg">
@@ -572,16 +571,16 @@ Real student success, powered by concept clarity and consistent practice.
                 <span className="rounded-full bg-amberx px-3 py-1 text-[11px] font-extrabold uppercase tracking-wide text-navy">Classes IX–XII · Commerce</span>
                 <h3 className="mt-3 font-display text-lg font-extrabold leading-snug text-navy">Strive for Excellence</h3>
                 <ul className="mt-3 divide-y divide-border text-sm">
-                  {[["IX–X", "Commercial Studies", "ICSE · CBSE · NIOS", "Board focus"], ["XI–XII", "Accountancy & Business Studies", "ISC · CBSE · NIOS", "Board focus"], ["UG/PG", "B.Com · BBA · MBA", "Commerce support", "Guidance"]].map(([rank, name, school, marks]) => (
+                  {[["IX–X", "Commercial Studies", "ICSE · CBSE · NIOS", "Projects + boards"], ["XI–XII", "Accountancy · Business · Economics", "ISC · CBSE · NIOS", "PYQs + model tests"], ["UG/PG", "B.Com · BBA · MBA", "Accounting · Finance · Marketing", "Semester guidance"]].map(([rank, name, school, marks]) => (
                     <li key={rank} className="flex items-center justify-between gap-3 py-2"><span><span className="block font-bold text-navy">{rank} · {name}</span><span className="block text-xs font-semibold text-muted">{school}</span></span><span className="shrink-0 font-display font-extrabold text-cyanx">{marks}</span></li>
                   ))}
                 </ul>
-                <p className="mt-2 text-xs leading-relaxed text-muted">Commerce tracks at Commerce Insight Tutorial, Madhyamgram.</p>
+                <p className="mt-2 text-xs leading-relaxed text-muted">Your commerce track at Commerce Insight Tutorial, Madhyamgram — school boards to degree.</p>
               </div>
             </article>
             {[
-              ["/images/gallery-maths.jpg", "Accountancy · Classes XI–XII", "Accountancy · Business Studies", "Board-pattern commerce teaching for ISC, CBSE & NIOS students."],
-              ["/images/gallery-board-revision.jpg", "Board Preparation", "Revise. Practise. Score.", "Previous-year questions, model tests and revision before board examinations."],
+              ["/images/gallery-maths.jpg", "Accountancy · Classes XI–XII", "Formats that fetch marks", "Partnership, company accounts, ratio and cash-flow — presented exactly as board examiners reward."],
+              ["/images/gallery-board-revision.jpg", "Board Preparation", "Revise. Practise. Present.", "Previous-year questions, model tests and answer-writing practice before ICSE, ISC, CBSE & NIOS boards."],
             ].map(([src, tag, title, text]) => (
               <article key={src} className="card-lift overflow-hidden rounded-[1.75rem] bg-white text-ink shadow-lg">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -597,7 +596,7 @@ Real student success, powered by concept clarity and consistent practice.
               <div>
                 <span className="rounded-full bg-tealx px-3 py-1 text-[11px] font-extrabold uppercase tracking-wide text-white">Student trust</span>
                 <h3 className="mt-4 font-display text-xl font-extrabold">5.0 ★ on Google</h3>
-                <p className="mt-2 text-sm leading-relaxed text-cyansoft">290 Google reviews from commerce students in Madhyamgram.</p>
+                <p className="mt-2 text-sm leading-relaxed text-cyansoft">290 Google reviews — students call Sir patient, clear and the best commerce teacher in Madhyamgram.</p>
               </div>
               <a href="#reviews" className="mt-5 inline-flex min-h-[44px] items-center font-display text-sm font-extrabold text-amberx underline decoration-amberx decoration-2 underline-offset-4">Read Google reviews below</a>
             </article>
@@ -608,7 +607,7 @@ Real student success, powered by concept clarity and consistent practice.
       {/* GALLERY */}
       <section data-section="9-gallery" id="gallery" className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:py-24">
         <p className="eyebrow mx-auto flex w-fit bg-cyanx/10 text-cyanx">Photo Gallery</p>
-        <h2 className="mt-3 text-center font-display text-3xl font-extrabold text-navy sm:text-4xl">Life at Commerce Insight Tutorial</h2>
+        <h2 className="mt-3 text-center font-display text-3xl font-extrabold text-navy sm:text-4xl">Inside the commerce classroom</h2>
         <div className="no-scrollbar snap-rail -mx-4 mt-8 flex gap-2 overflow-x-auto px-4 pb-1 sm:mx-0 sm:flex-wrap sm:justify-center sm:overflow-visible sm:px-0">
           {["All", "Students", "Events", "Achievements"].map((c) => (
             <button
@@ -634,7 +633,7 @@ Real student success, powered by concept clarity and consistent practice.
           ))}
         </div>
         <p className="mt-6 text-center text-sm text-muted">
-          Classroom moments from Commerce Insight Tutorial, Madhyamgram.
+          Real photos from Commerce Insight Tutorial, Madhyamgram — students, certificates and the centre itself. Tap any photo to view.
         </p>
       </section>
 
@@ -644,14 +643,14 @@ Real student success, powered by concept clarity and consistent practice.
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
               <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.25em] text-cyanx"><GoogleG className="h-5 w-5" /> Google Reviews</p>
-              <h2 className="mt-3 font-display text-3xl font-extrabold text-navy sm:text-4xl">Trusted by students & parents</h2>
+              <h2 className="mt-3 font-display text-3xl font-extrabold text-navy sm:text-4xl">Commerce students trust Sir</h2>
             </div>
             <div className="flex items-center gap-3">
               <GoogleG className="h-9 w-9" />
               <div><p className="font-display text-2xl font-extrabold leading-none text-navy">5.0 <span className="text-lg text-amberx">★★★★★</span></p><p className="mt-1 text-xs font-bold text-muted">290 Google reviews · verify on Maps</p></div>
             </div>
           </div>
-          <p className="mt-3 max-w-2xl text-sm text-muted">Review highlights from the Commerce Insight Tutorial Google Business Profile (5.0 stars, 290 reviews). Swipe to read more, or read the full reviews on Google.</p>
+          <p className="mt-3 max-w-2xl text-sm text-muted">In their own words from our Google Business Profile (5.0 stars, 290 reviews) — clear explanations, patience and individual attention. Swipe to read more.</p>
         </div>
         <div ref={reviewsRailRef} className="rail tilt-scene mx-auto mt-8 max-w-7xl px-4 pb-2 sm:px-6" aria-label="Real Google reviews, swipe sideways">
           {googleReviews.map((review) => {
@@ -684,13 +683,13 @@ Real student success, powered by concept clarity and consistent practice.
       {/* FAQ (Section 11) */}
       <section data-section="11-faq" id="faq" className="mx-auto max-w-4xl px-4 py-12 sm:px-6 sm:py-16 lg:py-24">
         <p className="eyebrow mx-auto flex w-fit bg-cyanx/10 text-cyanx">FAQ</p>
-        <h2 className="mt-3 text-center font-display text-3xl font-extrabold text-navy sm:text-4xl">Questions, answered</h2>
+        <h2 className="mt-3 text-center font-display text-3xl font-extrabold text-navy sm:text-4xl">Commerce questions, answered</h2>
         <label className="mt-9 block">
           <span className="sr-only">Search FAQs</span>
           <input
             value={faqQuery}
             onChange={(e) => setFaqQuery(e.target.value)}
-            type="search" aria-label="Search frequently asked questions" placeholder="Search FAQs — boards, fees…"
+            type="search" aria-label="Search frequently asked questions" placeholder="Search — Accountancy, boards, B.Com, fees…"
             className="min-h-[52px] w-full rounded-full bg-white px-6 font-semibold ring-1 ring-border outline-none focus:ring-2 focus:ring-cyanx"
           />
         </label>
@@ -717,9 +716,9 @@ Real student success, powered by concept clarity and consistent practice.
         <div className="bg-mist py-12 text-ink lg:py-16">
         <div className="mx-auto w-full max-w-3xl px-4 sm:px-6">
           <p className="text-xs font-bold uppercase tracking-[0.25em] text-cobalt">Admission Open · Enroll Now</p>
-          <h2 className="mt-3 font-display text-3xl font-extrabold text-navy sm:text-4xl">Start your learning journey</h2>
+          <h2 className="mt-3 font-display text-3xl font-extrabold text-navy sm:text-4xl">Start your commerce journey</h2>
           <p className="mt-3 max-w-xl leading-relaxed text-muted">
-            Quick admission enquiry in 5 simple steps. Final fee and batch are confirmed by the centre.
+            Tell us your class and board — Commercial Studies, Accountancy, Business Studies, Economics or B.Com/BBA/MBA — in 5 quick steps. Final fee and batch are confirmed by the centre.
           </p>
           <p className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm">
             <a href={enrollCourse ? `/checkout?course=${enrollCourse.id}` : "/checkout"} className="inline-flex min-h-[44px] items-center font-display font-extrabold text-cobalt underline decoration-amberx decoration-2 underline-offset-4">
@@ -738,14 +737,14 @@ Real student success, powered by concept clarity and consistent practice.
         <div className="grid gap-10 lg:grid-cols-2">
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.25em] text-cyanx">Contact & Location</p>
-            <h2 className="mt-3 font-display text-3xl font-extrabold text-navy sm:text-4xl">Visit Commerce Insight Tutorial</h2>
+            <h2 className="mt-3 font-display text-3xl font-extrabold text-navy sm:text-4xl">Visit us in Madhyamgram</h2>
             <dl className="mt-6">
               {[
                 ["Institute", "COMMERCE INSIGHT TUTORIAL — Classes IX–XII, B.Com, BBA & MBA — ICSE, ISC, CBSE & NIOS"],
                 ["Address", "1, Sodepur Road, Bankimpally, South Bankimpally, Madhyamgram, Kolkata, West Bengal 700129"],
                 ["Phone / WhatsApp", "098044 88560"],
                 ["Teacher", "Mr. Avishek Dam, M.Com, B.Ed"],
-                ["Courses", "Classes IX–XII, B.Com, BBA & MBA"],
+                ["Courses", "IX–XII Accountancy, Business Studies, Economics & Commercial Studies · B.Com · BBA · MBA"],
                 ["Hours", "Monday–Saturday · 9:00 AM–9:00 PM · Sunday closed"],
               ].map(([k, v]) => (
                 <div key={k} className="flex gap-4 border-b border-border py-4">
@@ -762,7 +761,7 @@ Real student success, powered by concept clarity and consistent practice.
           <div className="min-w-0 overflow-hidden rounded-2xl border border-border bg-white">
             <iframe title="Commerce Insight Tutorial location map — Madhyamgram 700129" src="https://www.google.com/maps?q=Commerce+Insight+Tutorial+Madhyamgram&z=17&output=embed" className="h-[360px] w-full border-0 sm:h-[420px]" loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen />
             <div className="flex flex-wrap items-center justify-between gap-3 p-5">
-              <div><h3 className="font-display font-extrabold text-navy">Find us in Madhyamgram</h3><p className="mt-0.5 text-sm text-muted">1, Sodepur Road, Bankimpally, Madhyamgram, Kolkata 700129</p></div>
+              <div><h3 className="font-display font-extrabold text-navy">Find your commerce classroom</h3><p className="mt-0.5 text-sm text-muted">1, Sodepur Road, Bankimpally, Madhyamgram, Kolkata 700129</p></div>
               <a href="https://www.google.com/maps/search/?api=1&query=Commerce+Insight+Tutorial+Madhyamgram+700129" target="_blank" rel="noreferrer" className="inline-flex min-h-[46px] items-center rounded-full bg-navy px-5 font-display text-sm font-extrabold text-white">Directions →</a>
             </div>
           </div>
@@ -780,7 +779,7 @@ Real student success, powered by concept clarity and consistent practice.
           <div>
             <Logo variant="stacked" />
             <p className="mt-4 text-sm leading-relaxed text-cyansoft">
-              Strive for Excellence. Classes IX–XII, B.Com, BBA & MBA commerce in Madhyamgram by Mr. Avishek Dam, M.Com, B.Ed.
+              Strive for Excellence. Accountancy, Business Studies & Economics for Classes IX–XII (ICSE, ISC, CBSE & NIOS) plus B.Com, BBA & MBA in Madhyamgram, by Mr. Avishek Dam, M.Com, B.Ed.
             </p>
           </div>
           <nav aria-label="Quick links">
@@ -867,7 +866,7 @@ Real student success, powered by concept clarity and consistent practice.
           </span>
           <h3 className="mt-4 font-display text-3xl font-extrabold text-navy">{selected.title}</h3>
           <p className="mt-3 leading-relaxed text-muted">{selected.description}</p>
-          <h4 className="mt-6 font-display font-extrabold text-navy">Chapter-wise syllabus</h4>
+          <h4 className="mt-6 font-display font-extrabold text-navy">Chapter-wise commerce syllabus</h4>
           <ul className="mt-3 grid gap-2 sm:grid-cols-2">
             {selected.syllabus.map((s, i) => (
               <li key={s} className="rounded-xl bg-mist px-4 py-3 text-sm font-semibold ring-1 ring-border">
@@ -875,7 +874,7 @@ Real student success, powered by concept clarity and consistent practice.
               </li>
             ))}
           </ul>
-          <h4 className="mt-6 font-display font-extrabold text-navy">Learning outcomes</h4>
+          <h4 className="mt-6 font-display font-extrabold text-navy">What you will be able to do</h4>
           <ul className="mt-2 space-y-1.5 font-semibold text-ink">
             {selected.outcomes.map((o) => (
               <li key={o}>✓ {o}</li>
@@ -916,8 +915,7 @@ Real student success, powered by concept clarity and consistent practice.
         <Modal onClose={() => setWhatsappOpen(false)} label="WhatsApp enquiry">
           <h3 className="font-display text-2xl font-extrabold text-navy">WhatsApp Enquiry</h3>
           <p className="mt-3 text-sm leading-relaxed text-muted">
-            Chat directly with Commerce Insight Tutorial on WhatsApp at 098044 88560. Your message is
-            ready below.
+            Ask Sir directly about Accountancy, Business Studies, Economics, Commercial Studies or B.Com/BBA/MBA batches on WhatsApp at 098044 88560. Your message is ready below.
           </p>
           <p className="mt-4 rounded-2xl bg-mist p-5 font-semibold leading-relaxed text-ink ring-1 ring-border">{whatsappMessage}</p>
           <div className="mt-5 grid gap-3 sm:flex">
@@ -999,7 +997,7 @@ function EnrollForm({ preselected }: { preselected: Course | null }) {
   };
 
   const next = () => {
-    if (step === 0 && !courseId) return setError("Please select a course to continue.");
+    if (step === 0 && !courseId) return setError("Please select a commerce course to continue.");
     if (step === 1 && !form.student.trim()) return setError("Please enter the student's full name.");
     if (step === 2) {
       if (!/^[6-9]\d{9}$/.test(form.phone.replace(/[\s-]/g, "").replace(/^\+91/, "")))
@@ -1010,7 +1008,7 @@ function EnrollForm({ preselected }: { preselected: Course | null }) {
       return setError("Please tick the confirmation so it is clear no payment is being taken online today.");
     setError("");
     if (step === 4) {
-      setReference(`PT-${new Date().getFullYear()}-${Math.random().toString(36).slice(2, 7).toUpperCase()}`);
+      setReference(`CI-${new Date().getFullYear()}-${Math.random().toString(36).slice(2, 7).toUpperCase()}`);
     }
     setStep(Math.min(step + 1, 5));
   };
@@ -1035,7 +1033,7 @@ function EnrollForm({ preselected }: { preselected: Course | null }) {
       <div className="fade-up text-ink">
         <div className="grid h-14 w-14 place-items-center rounded-full border-2 border-tealx text-2xl font-extrabold text-tealx" aria-hidden="true">✓</div>
         <p className="mt-5 text-xs font-bold uppercase tracking-[0.22em] text-tealx">Admission enquiry confirmed · No payment taken today</p>
-        <h3 className="mt-2 font-display text-3xl font-extrabold text-navy">You&apos;re on the list, {form.student.split(" ")[0] || "student"}!</h3>
+        <h3 className="mt-2 font-display text-3xl font-extrabold text-navy">Welcome to the commerce classroom, {form.student.split(" ")[0] || "student"}!</h3>
         <p className="mt-3 max-w-lg leading-relaxed text-muted">
           Admission enquiry for <strong className="text-ink">{form.student}</strong> — {course.title} at {form.centre}.
           Amount due today: <strong className="text-ink">₹0</strong>.
@@ -1043,9 +1041,9 @@ function EnrollForm({ preselected }: { preselected: Course | null }) {
         <p className="mt-4 font-mono text-sm font-bold text-navy">Reference: {reference}</p>
         <ol className="mt-8 grid gap-6 border-t border-border pt-6 sm:grid-cols-3">
           {[
-            ["1 · We confirm", "The centre confirms batch timing and the real fee on your preferred contact method."],
-            ["2 · Visit the centre", "Attend at Patuli Shibtala, Madhyamgram, or join online if confirmed for your batch."],
-            ["3 · Start learning", "Get notes, chapter plan and doubt support from your first class."],
+            ["1 · We confirm", "Sir confirms your commerce batch timing and the real fee on your preferred contact method."],
+            ["2 · Visit the centre", "Come to 1, Sodepur Road, Bankimpally, Madhyamgram — or join online if confirmed for your batch."],
+            ["3 · Open your ledger", "Bring your commerce book and notebook; get your chapter plan and doubt support from class one."],
           ].map(([title, text]) => (
             <li key={title}>
               <span className="font-display text-sm font-extrabold text-navy">{title}</span>
@@ -1066,7 +1064,7 @@ function EnrollForm({ preselected }: { preselected: Course | null }) {
             <span className="inline-flex items-center gap-2"><WhatsAppIcon /> Send enquiry on WhatsApp</span>
           </a>
           <button onClick={reset} className="min-h-[52px] rounded-full px-7 font-display font-extrabold text-navy ring-1 ring-navy">
-            Buy another course
+            Enquire for another course
           </button>
         </div>
       </div>
@@ -1110,8 +1108,8 @@ function EnrollForm({ preselected }: { preselected: Course | null }) {
 
       {step === 0 && (
         <fieldset className="mt-6 min-w-0">
-          <legend className="float-left w-full font-display text-2xl font-extrabold text-navy">Choose your course</legend>
-          <p className="clear-both pt-2 text-sm leading-relaxed text-muted">Select a course to continue. Batch timing and final fees will be confirmed by the centre.</p>
+          <legend className="float-left w-full font-display text-2xl font-extrabold text-navy">Choose your commerce course</legend>
+          <p className="clear-both pt-2 text-sm leading-relaxed text-muted">Commercial Studies, Accountancy, Business Studies, Economics or degree support — select one to continue. Batch timing and final fees will be confirmed by the centre.</p>
           <div className="mt-4 divide-y divide-border border-y border-border">
             {courses.map((c) => {
               const selectedCourse = courseId === c.id;
@@ -1138,7 +1136,7 @@ function EnrollForm({ preselected }: { preselected: Course | null }) {
       {step === 1 && (
         <div className="mt-6">
           <h3 className="font-display text-2xl font-extrabold text-navy">Student details</h3>
-          <p className="mt-2 text-sm leading-relaxed text-muted">Only the student name is required in this step. Your details help Sir suggest the right batch.</p>
+          <p className="mt-2 text-sm leading-relaxed text-muted">Only the student name is required here. Class and school help Sir match your board syllabus and batch pace.</p>
           <div className="mt-6 grid gap-x-5 gap-y-5 sm:grid-cols-2">
             <div><label className={labelCls} htmlFor="student">Student full name *</label><input id="student" className={inputCls} value={form.student} onChange={set("student")} autoComplete="name" placeholder="e.g. Aarav Sharma" /></div>
             <div>
@@ -1147,7 +1145,7 @@ function EnrollForm({ preselected }: { preselected: Course | null }) {
                 {["Class 9", "Class 10", "Class 11", "Class 12", "B.Com", "BBA", "MBA"].map((k) => <option key={k}>{k}</option>)}
               </select>
             </div>
-            <div><label className={labelCls} htmlFor="school">School name (optional)</label><input id="school" className={inputCls} value={form.school} onChange={set("school")} placeholder="Helps us match your board pace" /></div>
+            <div><label className={labelCls} htmlFor="school">School name (optional)</label><input id="school" className={inputCls} value={form.school} onChange={set("school")} placeholder="Helps Sir match your ICSE / ISC / CBSE / NIOS pace" /></div>
           </div>
         </div>
       )}
@@ -1168,7 +1166,7 @@ function EnrollForm({ preselected }: { preselected: Course | null }) {
       {step === 3 && (
         <div className="mt-6">
           <h3 className="font-display text-2xl font-extrabold text-navy">Preferences or a question</h3>
-          <p className="mt-2 text-sm leading-relaxed text-muted">Tell us the goal and centre — exact batch timing is confirmed after enquiry.</p>
+          <p className="mt-2 text-sm leading-relaxed text-muted">Board examination, semester or degree goal — tell Sir your target; exact batch timing is confirmed after enquiry.</p>
           <div className="mt-6 grid gap-x-5 gap-y-5 sm:grid-cols-2">
             <div>
               <label className={labelCls} htmlFor="target">Target examination</label>
@@ -1188,7 +1186,7 @@ function EnrollForm({ preselected }: { preselected: Course | null }) {
                 {["Morning (to confirm)", "Evening (to confirm)", "Weekend (to confirm)", "Any"].map((k) => <option key={k}>{k}</option>)}
               </select>
             </div>
-            <div className="sm:col-span-2"><label className={labelCls} htmlFor="question">Your question (optional)</label><textarea id="question" className={`${inputCls} min-h-[96px] py-3`} value={form.question} onChange={(e)=>{setForm({...form,question:e.target.value}); if(error)setError("");}} placeholder="Ask about batches, boards, online classes or anything else" /></div>
+            <div className="sm:col-span-2"><label className={labelCls} htmlFor="question">Your question (optional)</label><textarea id="question" className={`${inputCls} min-h-[96px] py-3`} value={form.question} onChange={(e)=>{setForm({...form,question:e.target.value}); if(error)setError("");}} placeholder="Ask about Accountancy chapters, board batches, B.Com subjects…" /></div>
           </div>
         </div>
       )}
@@ -1251,7 +1249,7 @@ function EnrollForm({ preselected }: { preselected: Course | null }) {
 
       <div className="sticky bottom-[calc(5.75rem+env(safe-area-inset-bottom))] z-20 mt-8 border-t border-border bg-mist/95 py-3 backdrop-blur lg:bottom-4">
         <p className="truncate text-xs font-semibold text-muted" aria-live="polite">
-          {courseId ? <>Selected: <span className="font-bold text-navy">{course.title}</span></> : "Select a course to continue"}
+          {courseId ? <>Selected: <span className="font-bold text-navy">{course.title}</span></> : "Select a commerce course to continue"}
         </p>
         <div className="mt-2 flex items-center gap-3">
           {step > 0 && (

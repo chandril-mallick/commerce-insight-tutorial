@@ -9,9 +9,9 @@ export const metadata: Metadata = {
     "Commerce Insight Tutorial, Madhyamgram — Classes IX–XII (ICSE, ISC, CBSE & NIOS), B.Com, BBA & MBA by Mr. Avishek Dam, M.Com, B.Ed. Accountancy, Business Studies and Economics. Rated 5.0 on Google (290 reviews).",
   icons: { icon: "/commerce-logo-icon.png?v=20261216-logo2", apple: "/commerce-logo-icon.png?v=20261216-logo2" },
   openGraph: {
-    title: "Commerce Insight Tutorial — Learn Strong. Score Higher.",
+    title: "Commerce Insight Tutorial — Master Commerce. Build Your Future.",
     description:
-      "Classes IX–XII, B.Com, BBA & MBA — ICSE, ISC, CBSE & NIOS commerce in Madhyamgram. Strive for Excellence.",
+      "Accountancy, Business Studies & Economics for Classes IX–XII (ICSE, ISC, CBSE & NIOS), plus B.Com, BBA & MBA in Madhyamgram. Strive for Excellence.",
     type: "website",
     images: ["/commerce-logo-stacked.png?v=20261216-logo2"],
   },

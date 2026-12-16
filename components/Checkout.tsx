@@ -105,7 +105,7 @@ const labelCls = "text-xs font-extrabold uppercase tracking-wider text-navy";
 
 export default function Checkout() {
   const params = useSearchParams();
-  const initialCourse = courses.find((c) => c.id === params.get("course")) ?? courses.find((c) => c.id === "class-9-10-all-subjects") ?? courses[0];
+  const initialCourse = courses.find((c) => c.id === params.get("course")) ?? courses.find((c) => c.id === "class-11-commerce") ?? courses[0];
 
   const [step, setStep] = useState(0); // 0 course, 1 student, 2 payment, 3 done
   const [courseId, setCourseId] = useState(initialCourse.id);
@@ -160,7 +160,7 @@ export default function Checkout() {
     setError("");
     setProcessing(true);
     window.setTimeout(() => {
-      setTxnId("PT" + Date.now().toString(36).toUpperCase().slice(-8));
+      setTxnId("CI" + Date.now().toString(36).toUpperCase().slice(-8));
       setProcessing(false);
       setStep(3);
     }, 1900);
@@ -192,12 +192,12 @@ export default function Checkout() {
       <main className="mx-auto max-w-6xl px-4 pb-16 pt-6 sm:px-6 sm:pt-10">
         <p className="text-xs font-extrabold uppercase tracking-[0.25em] text-cobalt">Admission · Enroll Now</p>
         <h1 className="mt-2 font-display text-3xl font-extrabold text-navy sm:text-4xl">
-          {step === 3 ? "Welcome to Commerce Insight Tutorial 🎉" : "Complete your admission"}
+          {step === 3 ? "Welcome to Commerce Insight Tutorial 🎉" : "Complete your commerce admission"}
         </h1>
         <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted sm:text-base">
           {step === 3
             ? "Demo checkout complete — no real charge. Follow the onboarding steps below; The centre will personally confirm admission, final fee and your batch."
-            : "Read your course details carefully, add student details, then preview payment with PhonePe, Google Pay, UPI or card. This is a demo checkout — no real money is charged and nothing is stored."}
+            : "Check your commerce course and syllabus, add student details, then preview payment with PhonePe, Google Pay, UPI or card. Demo checkout — no real money is charged and nothing is stored."}
         </p>
         <p className="mt-3 inline-flex rounded-full bg-amberx/20 px-3.5 py-1.5 text-xs font-extrabold text-navy ring-1 ring-amberx/50">
           Demo checkout preview — no real money is charged, no card/UPI payment is processed, and nothing is stored. Final admission & fee confirmed by the centre.
@@ -225,8 +225,8 @@ export default function Checkout() {
             <div className="aesthetic-side bg-white p-5 shadow-xl shadow-navy/5 ring-1 ring-border sm:p-8">
               {step === 0 && (
                 <section aria-label="Course details">
-                  <h2 className="font-display text-xl font-extrabold text-navy sm:text-2xl">1. Your course</h2>
-                  <p className="mt-1.5 text-sm text-muted">Please read the course details properly before the demo payment preview. Indicative fee shown; final fee confirmed by the centre. You can change the course here.</p>
+                  <h2 className="font-display text-xl font-extrabold text-navy sm:text-2xl">1. Your commerce course</h2>
+                  <p className="mt-1.5 text-sm text-muted">Read the syllabus and outcomes properly before the demo payment preview. Indicative fee shown; final fee confirmed by the centre. You can change the commerce course here.</p>
 
                   <label className={`${labelCls} mt-6 block`} htmlFor="course-select">Choose course</label>
                   <select id="course-select" className={inputCls} value={courseId} onChange={(e) => setCourseId(e.target.value)}>
@@ -245,7 +245,7 @@ export default function Checkout() {
                     <p className="mt-5 font-display text-3xl font-extrabold text-amberx">{inr(course.fee)}<span className="text-base font-bold text-cyansoft"> / month</span></p>
                   </article>
 
-                  <h3 className="mt-7 font-display font-extrabold text-navy">What you will learn</h3>
+                  <h3 className="mt-7 font-display font-extrabold text-navy">Chapter-wise commerce syllabus</h3>
                   <ul className="mt-3 grid gap-2 sm:grid-cols-2">
                     {course.syllabus.map((s, i) => (
                       <li key={s} className="rounded-xl bg-mist px-4 py-3 text-sm font-semibold text-ink ring-1 ring-border">{i + 1}. {s}</li>
@@ -254,11 +254,11 @@ export default function Checkout() {
                   <h3 className="mt-6 font-display font-extrabold text-navy">Learning outcomes</h3>
                   <ul className="mt-2.5 space-y-1.5 text-sm font-semibold text-ink">
                     {course.outcomes.map((o) => <li key={o}>✓ {o}</li>)}
-                    <li>✓ Notes, regular tests & doubt-solving with specialised teachers</li>
-                    <li>✓ Regular tests and revision cycles</li>
+                    <li>✓ Notes, chapter tests & doubt-solving with Avishek Sir</li>
+                    <li>✓ Previous-year questions and revision cycles</li>
                   </ul>
                   <div className="mt-6 grid gap-3 text-sm sm:grid-cols-3">
-                    {["Batch timing confirmed by centre", "Madhyamgram centre · Patuli Shibtala", "Study material included"].map((t) => (
+                    {["Batch timing confirmed by centre", "Sodepur Road, Bankimpally, Madhyamgram", "Study material included"].map((t) => (
                       <p key={t} className="rounded-xl bg-amberx/15 px-4 py-3 font-bold text-ink ring-1 ring-amberx/40">{t}</p>
                     ))}
                   </div>
@@ -268,7 +268,7 @@ export default function Checkout() {
               {step === 1 && (
                 <section aria-label="Student details">
                   <h2 className="font-display text-xl font-extrabold text-navy sm:text-2xl">2. Student details</h2>
-                  <p className="mt-1.5 text-sm text-muted">These details help the centre place the student in the right batch.</p>
+                  <p className="mt-1.5 text-sm text-muted">Class, board and school help Sir place the student in the right commerce batch.</p>
                   <div className="mt-6 grid gap-5 sm:grid-cols-2">
                     <div><label className={labelCls} htmlFor="student">Student name *</label><input id="student" className={inputCls} value={form.student} onChange={set("student")} placeholder="e.g. Ananya Das" autoComplete="name" /></div>
                     <div><label className={labelCls} htmlFor="klass">Class *</label>
@@ -360,8 +360,8 @@ export default function Checkout() {
                       <h3 className="font-display font-extrabold text-navy">Pay cash at the institute</h3>
                       <p className="mt-2 text-sm leading-relaxed text-muted">
                         Your seat will be reserved now. Please pay <strong className="text-ink">{inr(total)}</strong> in cash at
-                        Commerce Insight Tutorial, Humaipur Road, Sarat Kanan, Patuli Shibtala,
-                        Madhyamgram, West Bengal 700129 before the first class.
+                        Commerce Insight Tutorial, 1, Sodepur Road, Bankimpally, South Bankimpally,
+                        Madhyamgram, Kolkata, West Bengal 700129 before the first class.
                       </p>
                     </div>
                   )}
@@ -424,7 +424,7 @@ export default function Checkout() {
               <ul className="mt-5 space-y-2 border-t border-white/15 pt-5 text-xs font-bold text-cyansoft">
                 <li>🔒 Demo checkout preview — no real charge, nothing stored</li>
                 <li>★ 5.0 · 290 Google reviews</li>
-                <li>📍 Madhyamgram, Patuli Shibtala</li>
+                <li>📍 Sodepur Road, Bankimpally, Madhyamgram</li>
                 <li>📞 Help: <a href="tel:+919804488560" className="text-white underline decoration-amberx decoration-2 underline-offset-4">098044 88560</a></li>
               </ul>
               <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 rounded-2xl bg-white p-3.5">
@@ -487,12 +487,12 @@ export default function Checkout() {
             {/* Onboarding checklist */}
             <aside className="aesthetic-side bg-navy p-6 text-white lg:sticky lg:top-24" aria-label="Student onboarding">
               <h2 className="font-display text-lg font-extrabold">Your onboarding 🚀</h2>
-              <p className="mt-1.5 text-sm leading-relaxed text-cyansoft">Complete these steps before your first class at Commerce Insight.</p>
+              <p className="mt-1.5 text-sm leading-relaxed text-cyansoft">Complete these steps before your first commerce class with Avishek Sir.</p>
               <ol className="mt-5 space-y-3">
                 {[
                   ["Confirm on WhatsApp", "Send the ready message to 098044 88560 so the centre confirms your batch timing."],
                   ["Note your batch timing", "The centre will share your exact batch days and time on call/WhatsApp."],
-                  ["Bring to first class", "Notebook, pen, school commerce book and your last exam paper."],
+                  ["Bring to first class", "Notebook, pen, your Accountancy / Business Studies / Economics book and your last exam paper."],
                   ["Visit the centre", "1, Sodepur Road, Bankimpally, Madhyamgram 700129."],
                 ].map(([title, text], i) => (
                   <li key={title}>
@@ -513,7 +513,7 @@ export default function Checkout() {
                 ))}
               </ol>
               <p className="mt-5 rounded-2xl bg-amberx px-4 py-3.5 text-center font-display text-sm font-extrabold text-navy">
-                {onboardDone.every(Boolean) ? "All set — see you in class! 🎓" : `${onboardDone.filter(Boolean).length} of 4 steps done`}
+                {onboardDone.every(Boolean) ? "All set — see you in the commerce classroom! 🎓" : `${onboardDone.filter(Boolean).length} of 4 steps done`}
               </p>
               <a href="https://www.google.com/maps/dir/?api=1&destination=Commerce+Insight+Tutorial+Madhyamgram+700129" target="_blank" rel="noreferrer" className="mt-4 grid min-h-[48px] place-items-center rounded-full bg-white px-6 font-display text-sm font-extrabold text-navy transition hover:bg-mist">
                 Get Directions on Google Maps →
