@@ -1,0 +1,92 @@
+export type Course = {
+  id: string; title: string; klass: string;
+  category: "Secondary" | "Class XI" | "Class XII" | "Commerce" | "Degree" | "Board";
+  tags: string[]; description: string; outcomes: string[]; syllabus: string[];
+  level: string; accent: string; fee: number;
+};
+const c = (id:string,title:string,klass:string,category:Course["category"],tags:string[],description:string,outcomes:string[],syllabus:string[],level:string,accent:string,fee:number):Course =>
+  ({id,title,klass,category,tags,description,outcomes,syllabus,level,accent,fee});
+
+export const courses: Course[] = [
+  c("class-9-commercial-studies","Class IX — Commercial Studies & Commerce Foundation","Class 9","Secondary",["Secondary","Board","Commerce"],
+    "A strong commerce foundation for Class IX (ICSE, CBSE & NIOS) — commercial studies concepts, basic accounting language and study discipline before board year.",
+    ["Strong commerce basics","Chapter-wise clarity","Confidence for Class X boards"],
+    ["Commercial Studies","Introduction to Accounting","Business Organisations","Trade & Commerce Basics","Project Guidance"],
+    "Secondary · Class IX · ICSE · CBSE · NIOS","#14337F",1000),
+  c("class-10-commercial-studies","Class X — Commercial Studies (ICSE, CBSE & NIOS)","Class 10","Secondary",["Secondary","Board","Commerce"],
+    "Board-focused Class X commercial studies — chapter-wise teaching, board-pattern answers, project help, regular tests and revision.",
+    ["Board-pattern answer writing","Project and exam guidance","Revision system before boards"],
+    ["Commercial Studies","Accounting Basics","Marketing & Advertising","Consumer Protection","Previous-Year Questions"],
+    "Secondary · Class X · ICSE · CBSE · NIOS","#C9A227",1000),
+  c("class-11-commerce","Class XI Commerce — Accountancy, Business Studies & Economics","Class 11","Class XI",["Class XI","Commerce","Board"],
+    "Class XI commerce by Mr. Avishek Dam, M.Com, B.Ed — Accountancy, Business Studies and Economics concepts taught step by step for ISC, CBSE and NIOS students.",
+    ["Concept clarity from day one","Numerical practice in Accountancy","Weekly doubt-solving"],
+    ["Accountancy — Journal, Ledger & Trial Balance","Business Studies — Nature & Forms of Business","Economics — Microeconomics Basics","Commercial Mathematics Support"],
+    "Intermediate · Class XI · Commerce","#0D9488",1200),
+  c("class-12-commerce","Class XII Commerce — Accountancy, Business Studies & Economics","Class 12","Class XII",["Class XII","Commerce","Board"],
+    "Class XII board-focused commerce — partnership and company accounts, management principles, macroeconomics, previous-year questions and full revision cycles for ISC, CBSE and NIOS.",
+    ["Board-pattern answers","Previous-year question practice","Revision and mock tests"],
+    ["Partnership & Company Accounts","Ratio & Cash Flow Analysis","Principles of Management","Macroeconomics & Indian Economy","Previous-Year Questions"],
+    "Advanced · Class XII · Commerce","#14337F",1200),
+  c("accountancy-11-12","Accountancy — Classes XI–XII","Classes 11–12","Commerce",["Class XI","Class XII","Commerce"],
+    "Focused Accountancy for Classes XI–XII: journal entries, ledgers, financial statements, partnership and company accounts — practised until every format is automatic.",
+    ["Format mastery","Numerical speed and accuracy","Board readiness"],
+    ["Journal & Ledger","Financial Statements","Partnership Accounts","Company Accounts","Ratio & Cash Flow"],
+    "Commerce · Classes XI–XII","#0D9488",1000),
+  c("business-economics-11-12","Business Studies & Economics — Classes XI–XII","Classes 11–12","Commerce",["Class XI","Class XII","Commerce"],
+    "Business Studies concepts with real examples plus Economics theory and graphs — structured notes, board-pattern answers and systematic revision.",
+    ["Concept clarity","Graph and diagram practice","Revision system"],
+    ["Principles of Management","Marketing & Finance","Microeconomics","Macroeconomics","Indian Economic Development"],
+    "Commerce · Classes XI–XII","#14337F",1000),
+  c("bcom","B.Com — Commerce Degree Support","B.Com","Degree",["Degree","Commerce"],
+    "B.Com support in accounting, finance, taxation and business subjects — semester-wise guidance, concept clarity and examination preparation.",
+    ["Semester examination readiness","Accounting and finance clarity","Personal guidance"],
+    ["Financial Accounting","Cost & Management Accounting","Income Tax Basics","Business Law","Financial Management"],
+    "Degree · B.Com","#C9A227",1500),
+  c("bba","BBA — Management Degree Support","BBA","Degree",["Degree","Commerce"],
+    "BBA support across management, marketing, finance and business subjects — concepts explained simply with examination-focused revision.",
+    ["Management concept clarity","Examination preparation","Project guidance"],
+    ["Principles of Management","Marketing Management","Financial Management","Business Communication","Project Guidance"],
+    "Degree · BBA","#14337F",1500),
+  c("mba","MBA — Management Support","MBA","Degree",["Degree","Commerce"],
+    "MBA-level support in finance, marketing and management subjects — structured guidance for examinations, assignments and projects.",
+    ["Advanced concept clarity","Assignment and project guidance","Examination preparation"],
+    ["Financial Management","Marketing Management","Operations & HR Basics","Business Research","Project Guidance"],
+    "Postgraduate · MBA","#0D9488",1500),
+  c("board-preparation","Board Examination Preparation — ICSE, ISC, CBSE & NIOS","Classes 9–12","Board",["Board","Secondary","Class XI","Class XII"],
+    "Focused board preparation for ICSE, ISC, CBSE and NIOS commerce — answer writing, previous-year questions, model tests, revision planning and personal guidance before the examination.",
+    ["Board-pattern answer writing","Model test practice","Personal revision plan"],
+    ["Answer Writing Practice","Previous-Year Questions","Model Tests","Revision Planning","Doubt-Clearing Sessions"],
+    "Board students · Classes IX–XII","#C9A227",1200),
+];
+
+export const filters = ["All Courses","Secondary","Class XI","Class XII","Commerce","Degree","Board Preparation"] as const;
+
+export const faqs = [
+  { q:"Which classes do you teach?", a:"Commerce Insight Tutorial teaches Classes IX to XII commerce, along with B.Com, BBA and MBA students, by Mr. Avishek Dam, M.Com, B.Ed." },
+  { q:"Which boards do you cover?", a:"ICSE, ISC, CBSE and NIOS. Teaching follows your school board's syllabus and examination pattern." },
+  { q:"Which subjects are taught?", a:"Accountancy, Business Studies, Economics and Commercial Studies for school commerce, with accounting, finance, marketing and management support for B.Com, BBA and MBA." },
+  { q:"Who teaches at Commerce Insight Tutorial?", a:"Mr. Avishek Dam, M.Com, B.Ed. Students praise his clear explanations, patience, individual attention and supportive guidance in Google reviews." },
+  { q:"What are the centre timings?", a:"Monday to Saturday, 9:00 AM–9:00 PM; Sunday closed. Exact batch timings for your class are confirmed on enquiry — call or WhatsApp 098044 88560." },
+  { q:"What is the course fee?", a:"Indicative fees shown on this website start at ₹1,000/month and go up to ₹1,500/month, plus a one-time ₹500 admission fee. These are preview figures for the demo checkout — the final fee is confirmed personally by the centre before admission." },
+  { q:"How can I enrol?", a:"Tap Enroll Now on your course to read the course details and preview the demo checkout (PhonePe, Google Pay, UPI or card — no real charge and nothing is stored). Final admission and fee are confirmed by the centre; you can also enquire on WhatsApp at 098044 88560." },
+  { q:"Where is the centre located?", a:"1, Sodepur Road, Bankimpally, South Bankimpally, Madhyamgram, Kolkata, West Bengal 700129. Tap Get Directions on Google Maps in the contact section." },
+  { q:"How can parents contact the centre?", a:"Parents can call or WhatsApp 098044 88560, or use the admission enquiry form on this page. The centre is open Monday to Saturday, 9:00 AM–9:00 PM." },
+  { q:"How is Commerce Insight Tutorial rated?", a:"Commerce Insight Tutorial is rated 5.0 on Google with 290 reviews from commerce students in Madhyamgram. Its motto is Strive for Excellence." },
+];
+
+export const gallery = [
+  { src:"/images/gallery-classroom.jpg", label:"Commerce classroom learning", category:"Students" },
+  { src:"/images/gallery-students.jpg", label:"Students learning together", category:"Students" },
+  { src:"/images/gallery-maths.jpg", label:"Accountancy practice", category:"Students" },
+  { src:"/images/gallery-board-revision.jpg", label:"Board revision and mock tests", category:"Achievements" },
+  { src:"/images/about-students.jpg", label:"Guidance at the centre", category:"Events" },
+  { src:"/images/hero.jpg", label:"Life at Commerce Insight Tutorial", category:"Events" },
+];
+
+export const googleReviews = [
+  { name:"Google review", when:"Commerce student", text:"One of the best coaching centre.. One of the best knowledgeable teacher. A friendly and a helpful person as well... Best tutorial house for commerce aspirants." },
+  { name:"Google review", when:"Commerce student", text:"Great teacher indeed. Got a lot of help from him. A big thanks to him for all the help i recieved." },
+  { name:"Google review", when:"Commerce student", text:"Sir is very calm and good in nature he never shouts neither behaves rude with us if we are not getting one chapter he makes understand that chapter again and again" },
+  { name:"Google review", when:"Commerce student", text:"Very nice tutorial. Best commerce teacher in madhyamgram." },
+] as const;
