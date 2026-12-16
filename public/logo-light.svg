@@ -1,1 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 180"><rect x="8" y="18" width="144" height="144" rx="28" fill="#C9A227"/><text x="80" y="112" font-family="Arial" font-size="72" font-weight="800" fill="#0B1F4A" text-anchor="middle">CI</text><text x="172" y="82" font-family="Arial" font-size="46" font-weight="800" fill="#FFFFFF">COMMERCE INSIGHT</text><text x="174" y="128" font-family="Arial" font-size="30" font-weight="700" letter-spacing="8" fill="#C9A227">TUTORIAL</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="72" viewBox="0 0 330 72" fill="none">
+          <g transform="translate(4, 6)">
+          <!-- Left Page of Open Book -->
+          <path d="M6 42L27 47V23L6 18V42Z" fill="#2563EB"/>
+          <!-- Right Page of Open Book -->
+          <path d="M54 42L33 47V23L54 18V42Z" fill="#FFFFFF"/>
+          <!-- Ascending Bar Chart & Insight Arrow -->
+          <rect x="16" y="29" width="5" height="10" rx="1.5" fill="#10B981"/>
+          <rect x="27.5" y="18" width="5" height="21" rx="1.5" fill="#10B981"/>
+          <rect x="39" y="24" width="5" height="15" rx="1.5" fill="#10B981"/>
+          <path d="M30 8L37 16H23L30 8Z" fill="#10B981"/>
+        </g>
+          <text x="76" y="45" font-family="'Plus Jakarta Sans', sans-serif" font-size="28" font-weight="800" letter-spacing="-0.6" fill="#FFFFFF">Commerce <tspan fill="#60A5FA" font-weight="700">Insight</tspan></text>
+        </svg>

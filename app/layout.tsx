@@ -7,13 +7,13 @@ export const metadata: Metadata = {
   title: "Commerce Insight Tutorial | Classes IX–XII, B.Com, BBA & MBA — Madhyamgram",
   description:
     "Commerce Insight Tutorial, Madhyamgram — Classes IX–XII (ICSE, ISC, CBSE & NIOS), B.Com, BBA & MBA by Mr. Avishek Dam, M.Com, B.Ed. Accountancy, Business Studies and Economics. Rated 5.0 on Google (290 reviews).",
-  icons: { icon: "/logo.svg", apple: "/logo.svg" },
+  icons: { icon: "/logo-icon.svg?v=20261216-logo", apple: "/logo-icon.svg?v=20261216-logo" },
   openGraph: {
     title: "Commerce Insight Tutorial — Learn Strong. Score Higher.",
     description:
       "Classes IX–XII, B.Com, BBA & MBA — ICSE, ISC, CBSE & NIOS commerce in Madhyamgram. Strive for Excellence.",
     type: "website",
-    images: ["/logo-light.svg"],
+    images: ["/logo.svg?v=20261216-logo"],
   },
 };
 
@@ -29,8 +29,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <head>
         <link rel="preload" as="image" href="/images/hero.jpg" fetchPriority="high" />
-        <link rel="preload" as="image" href="/logo.svg" fetchPriority="high" />
-        <link rel="preload" as="image" href="/logo-light.svg" />
+        <link rel="preload" as="image" href="/logo.svg?v=20261216-logo" fetchPriority="high" />
+        <link rel="preload" as="image" href="/logo-light.svg?v=20261216-logo" />
       </head>
       <body><ImageReload />{children}</body>
     </html>
